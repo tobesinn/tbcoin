@@ -1,0 +1,14 @@
+[project]
+name = "tbcoin"
+description = "tbcoin fungible token smart contract for the Stacks blockchain"
+authors = ["abibaby2t-jpg"]
+telemetry = true
+cache_dir = "./.cache"
+
+[repl.analysis]
+passes = ["check_checker"]
+check_checker = { trusted_sender = false, trusted_caller = false, callee_filter = false }
+
+[contracts.tbcoin]
+path = "contracts/tbcoin.clar"
+epoch = "latest"
